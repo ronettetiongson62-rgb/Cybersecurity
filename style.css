@@ -1,0 +1,252 @@
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+header {
+    background: #0b1730;
+    padding: 18px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #38bdf8;
+    font-size: 26px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(135deg, #0b1730, #123b70);
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #dbeafe;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0b1730;
+    padding: 13px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* CONTENT SECTIONS */
+.introduction,
+.objectives {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.introduction h2,
+.objectives h2 {
+    color: #123b70;
+    margin-bottom: 15px;
+}
+
+.objectives ul {
+    padding-left: 25px;
+}
+
+.objectives li {
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #0b1730;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 60px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .introduction,
+    .objectives {
+        margin: 25px 15px;
+        padding: 25px;
+    }
+}
+
+/* =================================
+   10. CYBERSECURITY QUIZ
+================================= */
+
+.quiz-box {
+    max-width: 750px;
+    margin: 30px auto 0;
+    padding: 30px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+.quiz-box h3 {
+    color: #123b70;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+/* ANSWER BUTTONS */
+
+#answer-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.answer-btn {
+    padding: 15px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    color: #1e293b;
+    font-size: 15px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.answer-btn:hover:not(:disabled) {
+    background: #e0f2fe;
+    border-color: #0284c7;
+}
+
+.answer-btn:disabled {
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+/* FEEDBACK */
+
+#feedback {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #123b70;
+}
+
+/* NEXT BUTTON */
+
+#next-btn {
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#next-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* SCORE */
+
+#score {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #123b70;
+    text-align: right;
+}
+
+/* MOBILE QUIZ DESIGN */
+
+@media (max-width: 600px) {
+
+    .quiz-box {
+        padding: 20px;
+    }
+
+    #answer-buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .quiz-box h3 {
+        font-size: 19px;
+    }
+
+}
